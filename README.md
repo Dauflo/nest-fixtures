@@ -15,6 +15,8 @@ Currently this package only works for Mongodb databases.
 
 Before you get started, you'll have to install a few packages. Obviously you need `@dauflo/nest-fixtures`. You'll also need `nest-commander` to run your fixtures command.
 
+`@nestjs/common`, `@nestjs/core`, `@nestjs/mongoose`, `mongoose`, `nest-commander` and `reflect-metadata` are peer dependencies: the package uses your application's own copies (NestJS 11 or 12), so that the fixtures module shares your application's dependency injection container.
+
 ```bash
 npm i nest-commander @dauflo/nest-fixtures
 ```
